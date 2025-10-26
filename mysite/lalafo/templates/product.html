@@ -1,0 +1,10 @@
+{% for product in products %}
+<Li>
+     <p><a href="{% url 'product_detail' product.pk %}"> Название:{{product.produkt_name}}</a></p>
+    <p> Цена: {{ product.price }}</p>
+    <p> Телефон номер: {{ product.phone_namber }}</p>
+    <p> какого года :{{ product.product_date }}</p>
+</Li>
+{% endfor %}
+
+<button><a href="{% url 'product_create'%}"> CREATE </a></button>

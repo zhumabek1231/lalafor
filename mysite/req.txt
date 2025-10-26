@@ -1,0 +1,5 @@
+Collecting freez
+  Downloading freez-0.0.0-py3-none-any.whl.metadata (957 bytes)
+Downloading freez-0.0.0-py3-none-any.whl (2.6 kB)
+Installing collected packages: freez
+Successfully installed freez-0.0.0
